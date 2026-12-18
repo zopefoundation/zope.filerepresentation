@@ -2,7 +2,7 @@
 # https://github.com/zopefoundation/meta/tree/master/src/zope/meta/pure-python
 [meta]
 template = "pure-python"
-commit-id = "f63da99d"
+commit-id = "5be5355e"
 
 [python]
 with-windows = false
@@ -18,3 +18,6 @@ testenv-setenv = ["ZOPE_INTERFACE_STRICT_IRO=1"]
 
 [coverage]
 fail-under = 100
+
+[pypi]
+trusted-publishing = true
